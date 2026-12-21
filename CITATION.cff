@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: >-
+  If you use attributeCharacterization, please cite this software using the
+  metadata below.
+type: software
+title: "attributeCharacterization: A Java Library for Data Attribute Characterization"
+version: "0.1.0"
+authors:
+  - family-names: "Bernard"
+    given-names: "Juergen"
+abstract: >-
+  attributeCharacterization is a Java library that helps parsing, analyzing, and
+  interpreting data attributes (columns of data tables). Interactive visual
+  interfaces ease the task even for non-programmers and lay users, enabling
+  attribute characterization for a broad audience. The library builds on
+  ComplexDataObject, DMandML, and infoVis.
+license: Apache-2.0
+repository-code: "https://github.com/TKnudsen/attributeCharacterization"
+url: "https://github.com/TKnudsen/attributeCharacterization"
+keywords:
+  - Java
+  - data attribute characterization
+  - data parsing
+  - data analysis
+  - data types
+  - information visualization
+  - research software
