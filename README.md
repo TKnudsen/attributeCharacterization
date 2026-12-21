@@ -6,17 +6,17 @@ Requires Java 21 or later.
 
 ## Usage
 
-Current snapshot:
+Maven dependency:
 
 ```xml
 <dependency>
   <groupId>com.github.tknudsen</groupId>
   <artifactId>attribute-characterization</artifactId>
-  <version>0.1.0-SNAPSHOT</version>
+  <version>0.1.0</version>
 </dependency>
 ```
 
-Built on top of the [ComplexDataObject](https://github.com/TKnudsen/ComplexDataObject) and [infoVis](https://github.com/TKnudsen/infoVis) libraries, which are pulled in transitively as SNAPSHOT dependencies from the same TKnudsen ecosystem.
+Built on top of the [ComplexDataObject](https://github.com/TKnudsen/ComplexDataObject) and [infoVis](https://github.com/TKnudsen/infoVis) libraries, which are published on Maven Central and pulled in transitively from the same TKnudsen ecosystem.
 
 ## The Problem
 
